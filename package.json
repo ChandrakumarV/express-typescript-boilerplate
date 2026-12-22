@@ -8,8 +8,8 @@
   },
   "main": "index.js",
   "scripts": {
-    "build": "tsc --noEmit false --rootDir src --outDir dist",
     "dev": "node --watch --env-file=.env src/index.ts",
+    "build": "tsc --noEmit false",
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
