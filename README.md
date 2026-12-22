@@ -61,14 +61,19 @@ pnpm dev
 ## Project Structure
 
 ```text
-src/
-├── config/
-├── controllers/
-├── middlewares/
-├── routes/
-├── services/
-├── utils/
-└── index.ts
+.
+├── package.json
+├── pnpm-lock.yaml
+├── tsconfig.json
+├── eslint.config.mjs
+├── README.md
+├── LICENSE
+└── src/
+    ├── config/
+    │   └── env.ts
+    ├── routes/
+    │   └── health.routes.ts
+    └── index.ts
 ```
 
 ## License
